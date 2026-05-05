@@ -1,0 +1,170 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------------------------
+   CONTAINER (LOGIN / SIGNUP / RECIPE)
+------------------------------ */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ------------------------------
+   HEADINGS
+------------------------------ */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e85d04;
+    font-weight: 600;
+}
+
+/* ------------------------------
+   FORMS
+------------------------------ */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 16px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #e85d04;
+    box-shadow: 0 0 0 2px rgba(232, 93, 4, 0.15);
+}
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #e85d04, #f48c06);
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(232, 93, 4, 0.35);
+}
+
+/* ------------------------------
+   LINKS
+------------------------------ */
+a {
+    text-decoration: none;
+    color: #e85d04;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* ------------------------------
+   LOGOUT BUTTON
+------------------------------ */
+.logout {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.logout button {
+    padding: 8px 14px;
+    font-size: 13px;
+    background: #e63946;
+}
+
+.logout button:hover {
+    box-shadow: 0 6px 15px rgba(230, 57, 70, 0.4);
+}
+
+/* ------------------------------
+   RECIPE OUTPUT
+------------------------------ */
+.output {
+    margin-top: 20px;
+    background: #fff3e0;
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 5px solid #e85d04;
+}
+
+.output h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.output p {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+@media (max-width: 480px) {
+    .container {
+        margin: 20px;
+        padding: 22px;
+    }
+}
